@@ -1,0 +1,7 @@
+{
+  "name": "EuDigo: Saúde Transparente Registro",
+  "description": "Portal oficial de transparência de estoque de medicamentos para as 18 unidades de saúde de Registro, SP. Focado em acessibilidade para idosos e clareza de dados.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
